@@ -17,7 +17,7 @@
 window.ROK_LIVE = {
 
   /* 이 파일이 마지막으로 갱신된 날 (봇이 덮어씀) */
-  updated: '2026-12-19',
+  updated: '2026-12-20',
 
   /* 값의 출처 — 'seed'(사람이 넣은 씨앗) | 'bot'(Actions) | 'browser'(fetch) */
   source: 'bot',
@@ -28,12 +28,12 @@ window.ROK_LIVE = {
         i18n.js 의 fx 와 data.js 의 '원/달러 환율' 이 따로 놀면
         사이트가 자기모순에 빠집니다. data.js 쪽은 이제 이 값을 읽습니다.
      ----------------------------------------------------------- */
-  fxUpdated: '2026-12-19',
+  fxUpdated: '2026-12-20',
   fx: {
-    USD: 1344,   EUR: 1439,   JPY: 8.32,   CNY: 199.7,  GBP: 1718,
-    TWD: 40.57,  INR: 14.53,  BRL: 237.3,  RUB: 16.16,  IDR: 0.0729,
-    VND: 0.0517, THB: 39.31,  TRY: 26.19,  SAR: 358.4,  AED: 365.9,
-    MXN: 67.27,  CAD: 932,    AUD: 868.8,  CHF: 1548,   SGD: 1033,
+    USD: 1342,   EUR: 1439,   JPY: 8.33,   CNY: 199.7,  GBP: 1721,
+    TWD: 40.52,  INR: 14.49,  BRL: 237.4,  RUB: 16.16,  IDR: 0.0728,
+    VND: 0.0517, THB: 39.33,  TRY: 26.19,  SAR: 358,    AED: 365.6,
+    MXN: 67.31,  CAD: 932,    AUD: 868.1,  CHF: 1550,   SGD: 1033,
     HKD: 171.7,  PLN: 324,    SEK: 127.5
   },
 
